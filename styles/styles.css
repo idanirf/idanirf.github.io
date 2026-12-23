@@ -556,3 +556,43 @@ h1 {
 
 .modal-footer { margin-top: 30px; text-align: center; }
 .modal-footer .btn-client { display: block; width: 100%; text-align: center; }
+/* Ajustes de portfolio profesional */
+:root {
+  --bbva-navy: #142d4e;
+  --bbva-blue: #2463eb;
+  --bbva-light: #4b7cf3;
+}
+.hero-actions { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.hero-actions .btn-main { margin: 0; }
+.btn-secondary { display: inline-block; padding: 14px 24px; border: 1px solid var(--border); border-radius: 4px; color: var(--text-main); text-decoration: none; font-weight: 700; }
+.btn-secondary:hover { border-color: var(--bbva-blue); color: var(--bbva-blue); }
+.hero-footer { margin-top: 28px !important; font-size: .9rem !important; }
+.logo { text-decoration: none; }
+.project-featured { grid-column: 1 / -1; border: 1px solid var(--bbva-blue); position: relative; }
+.project-kicker { display: inline-block; color: var(--bbva-blue); font-size: .72rem; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; margin-bottom: 12px; }
+.project-role { margin-top: 18px; }
+.project-note { display: block; color: var(--text-gray); font-size: .76rem; margin-top: 14px; }
+.footer p + p { color: var(--text-gray); font-size: .82rem; margin-top: 5px; }
+@media (max-width: 1050px) {
+  .navbar { height: auto; border-radius: 22px; top: 10px; }
+  .nav-content { padding: 14px 20px; flex-wrap: wrap; gap: 12px; }
+  .nav-left { flex-wrap: wrap; gap: 10px; }
+  .logo { margin-right: 12px; }
+  .main-menu { display: flex; flex-wrap: wrap; gap: 10px 14px; }
+  .main-menu a { margin-right: 0; font-size: .8rem; }
+  .nav-right { margin-left: auto; }
+}
+@media (max-width: 760px) {
+  .hero { grid-template-columns: 1fr; gap: 35px; padding: 90px 0 65px; }
+  h1 { font-size: clamp(2.5rem, 11vw, 3.5rem); }
+  .hero-image { max-width: 420px; }
+  .section { padding: 65px 0; }
+  .section-title { font-size: 2rem; margin-bottom: 30px; }
+  .about-grid { grid-template-columns: 1fr; gap: 30px; }
+  .nav-content { align-items: flex-start; }
+  .nav-left { width: 100%; }
+  .main-menu { width: 100%; overflow-x: auto; flex-wrap: nowrap; padding: 4px 0 8px; }
+  .main-menu a { white-space: nowrap; }
+  .nav-right { width: 100%; justify-content: flex-end; }
+  .project-featured { grid-column: auto; }
+}

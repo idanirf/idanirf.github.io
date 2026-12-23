@@ -1,312 +1,198 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Daniel Rodríguez | Portfolio Profesional</title>
-    <link rel="stylesheet" href="./styles/styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio profesional de Daniel Rodríguez Fernández. Project Manager, transformación digital, Salesforce, Genesys y análisis de datos.">
+  <title>Daniel Rodríguez Fernández | Project Manager & Technology</title>
+  <link rel="stylesheet" href="./styles/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
 </head>
 <body>
-
-    <nav class="navbar">
-        <div class="container nav-content">
-            <div class="nav-left">
-                <div class="logo">DANI<span>RODRÍGUEZ</span></div>
-                <div class="main-menu">
-                    <a href="#sobre-mi" class="active">Sobre mí</a>
-                    <a href="#trayectoria">Trayectoria</a>
-                    <a href="#educacion">Educación</a>
-                    <a href="#certificaciones">Certificaciones</a>
-                    <a href="#proyectos">Proyectos</a>
-                </div>
-            </div>
-
-            <div class="nav-right">
-                <button id="theme-toggle" class="btn-icon" title="Cambiar modo">🌓</button>
-                <a href="#" class="btn-login" id="contact-trigger">Contacto</a>
-                <a href="./docs/cvDanielRodriguez.pdf" download class="btn-client">Descargar CV</a>
-            </div>
+  <nav class="navbar">
+    <div class="container nav-content">
+      <div class="nav-left">
+        <a class="logo" href="#inicio" aria-label="Inicio">DANI<span>RODRÍGUEZ</span></a>
+        <div class="main-menu">
+          <a href="#sobre-mi" class="active">Sobre mí</a>
+          <a href="#trayectoria">Experiencia</a>
+          <a href="#educacion">Educación</a>
+          <a href="#certificaciones">Certificaciones</a>
+          <a href="#proyectos">Proyectos</a>
         </div>
-    </nav>
-
-    <main class="container">
-        <section class="hero">
-    <div class="hero-text">
-        <span class="eyebrow">Tech Specialist ERP/CRM - Salesforce</span>
-        <h1>Ingeniería que impulsa tu negocio.</h1>
-        <p>Especialista en convertir datos complejos en soluciones estratégicas. Actualmente desarrollando el futuro digital en <strong>BBVA</strong>.</p>
-        
-        <a href="https://www.linkedin.com/in/danielrodriguezfern/" target="_blank" class="btn-main">Más información</a>
-        
-        <p class="hero-footer">Basado en Madrid. Disponible para proyectos remotos y presenciales.</p>
+      </div>
+      <div class="nav-right">
+        <button id="theme-toggle" class="btn-icon" title="Cambiar modo" aria-label="Cambiar modo">🌓</button>
+        <a href="#" class="btn-login" id="contact-trigger">Contacto</a>
+        <a href="./docs/cvDanielRodriguez.pdf" download class="btn-client">Descargar CV</a>
+      </div>
     </div>
-    <div class="hero-image">
-        <div class="image-card">
-            <img src="./img/photoProfile.jpeg" alt="Daniel Rodríguez">
+  </nav>
+
+  <main class="container">
+    <section class="hero" id="inicio">
+      <div class="hero-text">
+        <span class="eyebrow">Project Manager · Digital Transformation · Data Analytics</span>
+        <h1>Conectando negocio y tecnología.</h1>
+        <p>Gestiono proyectos y convierto necesidades de negocio en soluciones tecnológicas. Combino análisis funcional, coordinación de equipos, calidad y visión del dato para impulsar mejoras con impacto real.</p>
+        <div class="hero-actions">
+          <a href="#trayectoria" class="btn-main">Conoce mi experiencia</a>
+          <a href="https://www.linkedin.com/in/danielrodriguezfern/" target="_blank" rel="noopener noreferrer" class="btn-secondary">LinkedIn ↗</a>
         </div>
-    </div>
-</section>
-
-        <section id="sobre-mi" class="section">
-            <h2 class="section-title">Sobre mí</h2>
-            <div class="about-grid">
-                <div class="about-content">
-                    <p>Soy un profesional especializado en la <strong>administración y desarrollo de soluciones en Salesforce</strong>, con una sólida trayectoria optimizando procesos de negocio en el sector financiero. Mi enfoque se centra en maximizar la eficiencia de la plataforma mediante una configuración robusta y una arquitectura escalable.</p>
-                    <p>Actualmente, formo parte del equipo técnico de <strong>BBVA</strong>, donde gestiono evolutivos críticos para el CRM, resolviendo desafíos técnicos complejos y asegurando la excelencia operativa. Mi experiencia como docente me permite, además, traducir necesidades de negocio en soluciones técnicas claras y liderar la formación de equipos en el ecosistema Salesforce.</p>
-                </div>
-                <div class="skills-grid">
-                    <span class="skill-tag">Salesforce</span>
-                    <span class="skill-tag">SQL</span>
-                    <span class="skill-tag">Apex & LWC</span>
-                    <span class="skill-tag">Kotlin</span>
-                    <span class="skill-tag">Java</span>
-                    <span class="skill-tag">Powercenter</span>
-                    <span class="skill-tag">Agile & Jira</span>
-                    <span class="skill-tag">Git</span>
-                    <span class="skill-tag">Gestión de proyectos</span>
-                    <span class="skill-tag">SonarQube</span>
-                    <span class="skill-tag">AWS</span>
-                </div>
-            </div>
-        </section>
-
-        <section id="trayectoria" class="section">
-            <h2 class="section-title">Trayectoria profesional</h2>
-            <div class="timeline">
-                
-                <div class="timeline-item">
-                    <div class="timeline-date">Septiembre 2024 - Actualidad</div>
-                    <div class="timeline-info">
-                        <h3>Tech Specialist ERP/CRM - Salesforce · BBVA Technology S.L.U.</h3>
-                        <div class="timeline-desc">
-                            <p>Soporte transversal a líneas de negocio en el desarrollo de evolutivos para Salesforce CRM Gestor.</p>
-                            <ul class="duties-list">
-                                <li>Gestión y tratamiento de incidencias mediante correctivos de código en Salesforce y Powercenter (ETL).</li>
-                                <li>Resolución de deuda técnica detectada por herramientas de evaluación de código (Chimera, SonarQube).</li>
-                                <li>Análisis y tratamiento de datos desde AWS para auditorías y procesos internos.</li>
-                                <li>Apertura y seguimiento completo de Modelos de solución de arquitectura (MSA).</li>
-                                <li>Implementación de flujos de testing continuos (funcionales, regresión y validación).</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-date">Septiembre 2023 - Diciembre 2024</div>
-                    <div class="timeline-info">
-                        <h3>Data Engineer & Salesforce Dev · BBVA Technology S.L.U.</h3>
-                        <div class="timeline-desc">
-                            <p>Etapa enfocada en la línea de negocio de capacidades y herramientas comerciales, área de Data ETL y desarrollo Salesforce.</p>
-                            <ul class="duties-list">
-                                <li>Coordinador del equipo de Data, implementando mejoras en la metodología de trabajo basadas en Agile.</li>
-                                <li>Responsable de las implantaciones: gestión de ventanas de despliegue y elaboración de documentación técnica/funcional.</li>
-                                <li>Desarrollo de procesos ETL complejos utilizando tecnología Powercenter.</li>
-                                <li>Aseguramiento de la integridad de datos en el trasvase entre sistemas CRM y entornos de analítica.</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-date">Marzo 2021 - Junio 2021</div>
-                    <div class="timeline-info">
-                        <h3>Técnico en Seguridad Informática · GhM Soluciones Informáticas S.L.</h3>
-                        <div class="timeline-desc">
-                            <p>Administración de seguridad perimetral y soporte técnico corporativo.</p>
-                            <ul class="duties-list">
-                                <li>Implementación de firewalls SonicWall, políticas de seguridad avanzadas y configuración de VPN.</li>
-                                <li>Administración de Active Directory (AD) y sistemas de control horario.</li>
-                                <li>Planificación del proceso de implementación y elaboración de documentación técnica.</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-                <div class="timeline-item">
-            <div class="timeline-date"> Septiembre 2022 -  Marzo 2025</div>
-            <div class="timeline-info">
-                <h3>Profesor Especialista en FP Informática · Clases Particulares</h3>
-                <div class="timeline-desc">
-                    <p>Formación personalizada y refuerzo técnico para alumnos de Grados Medios y Superiores.</p>
-                    <ul class="duties-list">
-                        <li>Impartición de módulos críticos en <strong>ASIR, DAM y DAW</strong>: Bases de Datos, Programación (Java/Python), Sistemas Operativos y Redes.</li>
-                        <li>Apoyo técnico en el Grado Medio de <strong>Sistemas Microinformáticos y Redes (SMR)</strong>, cubriendo montaje, mantenimiento y configuración de servicios.</li>
-                        <li>Preparación de exámenes prácticos y tutorización de Proyectos de Fin de Ciclo, enfocados en metodologías limpias y buenas prácticas de desarrollo.</li>
-                        <li>Adaptación de conceptos complejos de ingeniería (SQL, lógica de programación) a niveles académicos, mejorando el rendimiento de los alumnos.</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-        </div>
-        </section>
-
-    <section id="educacion" class="section">
-    <h2 class="section-title">Educación Académica</h2>
-    <div class="education-grid">
-        <div class="education-card">
-            <div class="edu-icon">🎓</div>
-            <div class="edu-info">
-                <h3>Desarrollo de Aplicaciones Multiplataforma (DAM)</h3>
-                <p class="edu-school">Grado Superior</p>
-                <span class="edu-tag">Programación & Software</span>
-            </div>
-        </div>
-
-        <div class="education-card">
-            <div class="edu-icon">⚙️</div>
-            <div class="edu-info">
-                <h3>Sistemas Microinformáticos y Redes</h3>
-                <p class="edu-school">Grado Medio</p>
-                <span class="edu-tag">Sistemas & Redes</span>
-            </div>
-        </div>
+        <p class="hero-footer">Madrid, España · Project Manager en Movistar Prosegur Alarmas</p>
+      </div>
+      <div class="hero-image"><div class="image-card"><img src="./img/photoProfile.jpeg" alt="Daniel Rodríguez Fernández"></div></div>
     </section>
 
-<section id="certificaciones" class="section">
-    <h2 class="section-title">Formación y Certificaciones Técnicas</h2>
-    <div class="certs-grid">
-        
-        <div class="cert-card">
-            <div class="cert-badge">☁️</div>
-            <div class="cert-content">
-                <h3>Kotlin Developer for Backend</h3>
-                <p>OpenWebinars · Certificado Profesional</p>
-                <a href="https://github.com/idanirf/Certifications/blob/master/kotlin_developer_for_backend.pdf" target="_blank" class="cert-date">Ver Credencial</a>
-            </div>
+    <section id="sobre-mi" class="section">
+      <h2 class="section-title">Sobre mí</h2>
+      <div class="about-grid">
+        <div class="about-content">
+          <p>Soy un profesional del ámbito tecnológico con experiencia en <strong>gestión de proyectos, análisis funcional, Salesforce, integración de sistemas y datos</strong>. Mi trabajo consiste en conectar las necesidades de negocio con los equipos técnicos y acompañar las soluciones durante todo su ciclo de vida: desde la definición de requisitos hasta las pruebas, validación, puesta en producción y seguimiento.</p>
+          <p>Actualmente trabajo como <strong>Project Manager en Movistar Prosegur Alarmas</strong>, donde coordino iniciativas de evolución tecnológica y participo en el diseño y desarrollo de soluciones junto a equipos técnicos. Entre ellas, una plataforma propia de gestión operativa y productividad integrada con Salesforce y Genesys, actualmente en producción.</p>
+          <p>Mi trayectoria anterior en BBVA Technology reforzó mi experiencia en ecosistemas CRM, desarrollo, procesos ETL, calidad del software y metodologías Agile. Aporto una visión transversal que combina orientación al negocio, capacidad técnica y comunicación con los equipos.</p>
         </div>
-
-        <div class="cert-card">
-            <div class="cert-badge">🐍</div>
-            <div class="cert-content">
-                <h3>Conociendo PySpark</h3>
-                <p>OpenWebinars · Big Data & ML</p>
-                <a href="https://drive.google.com/file/d/1PjwiMKNqGUBUI558NrpxkrYjIomDb0hC/view" target="_blank" class="cert-date">Ver Credencial</a>
-            </div>
+        <div class="skills-grid">
+          <span class="skill-tag">Project Management</span><span class="skill-tag">Salesforce</span>
+          <span class="skill-tag">Genesys</span><span class="skill-tag">Business Analysis</span>
+          <span class="skill-tag">Data Analytics</span><span class="skill-tag">QA & Testing</span>
+          <span class="skill-tag">Integración de sistemas</span><span class="skill-tag">Agile</span>
+          <span class="skill-tag">Apex & LWC</span><span class="skill-tag">SQL</span>
+          <span class="skill-tag">Java · Kotlin</span><span class="skill-tag">Powercenter ETL</span>
+          <span class="skill-tag">Jira · Git</span><span class="skill-tag">AWS</span>
         </div>
+      </div>
+    </section>
 
-        <div class="cert-card">
-            <div class="cert-badge">📊</div>
-            <div class="cert-content">
-                <h3>Curso Kotlin</h3>
-                <p>OpenWebinars · Certificación técnica</p>
-                <a href="https://openwebinars.net/cert/7QAI" target="_blank" class="cert-date">Ver Credencial</a>
+    <section id="trayectoria" class="section">
+      <h2 class="section-title">Trayectoria profesional</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-date">Mayo 2026 – Actualidad</div>
+          <div class="timeline-info">
+            <h3>Project Manager · Movistar Prosegur Alarmas S.L.</h3>
+            <div class="timeline-desc">
+              <p>Gestión de proyectos y coordinación entre las áreas de negocio y los equipos técnicos para definir, desarrollar y evolucionar soluciones sobre el ecosistema Salesforce y aplicaciones integradas.</p>
+              <ul class="duties-list">
+                <li>Identificación de necesidades de negocio y traducción a requerimientos funcionales y técnicos.</li>
+                <li>Seguimiento de la calidad de las soluciones, supervisión de pruebas funcionales y de regresión y validación de nuevas funcionalidades.</li>
+                <li>Coordinación de la administración funcional de la plataforma y sus aplicaciones, así como apoyo a la adopción y capacitación de usuarios.</li>
+                <li>Análisis y comunicación de indicadores para medir el cumplimiento funcional y apoyar la toma de decisiones.</li>
+                <li>Responsabilidad end-to-end del proyecto de un nuevo sistema de Gestión de Retribución Variable.</li>
+                <li>Soporte directo al equipo de Back Office y conocimientos funcionales de administración de Genesys.</li>
+              </ul>
             </div>
+          </div>
         </div>
-
-        <div class="cert-card highlight-bbva">
-            <div class="cert-badge">☁️</div>
-            <div class="cert-content">
-                <h3>Administrador Principiante</h3>
-                <p>Trailhead by Salesforce</p>
-                <span class="cert-date">Expedición: Jul. 2024</span>
+        <div class="timeline-item">
+          <div class="timeline-date">Septiembre 2024 – Abril 2026</div>
+          <div class="timeline-info">
+            <h3>Tech Specialist ERP/CRM – Salesforce · BBVA Technology S.L.U.</h3>
+            <div class="timeline-desc">
+              <p>Soporte transversal a líneas de negocio en el desarrollo y mantenimiento evolutivo de Salesforce CRM Gestor.</p>
+              <ul class="duties-list">
+                <li>Gestión y resolución de incidencias mediante correctivos de código en Salesforce y Powercenter (ETL).</li>
+                <li>Resolución de deuda técnica identificada con herramientas de análisis de código como Chimera y SonarQube.</li>
+                <li>Análisis y tratamiento de datos desde AWS para auditorías y procesos internos.</li>
+                <li>Apertura y seguimiento de Modelos de Solución de Arquitectura (MSA).</li>
+                <li>Implementación y seguimiento de pruebas funcionales, de regresión y validación.</li>
+              </ul>
             </div>
+          </div>
         </div>
-
-        <div class="cert-card highlight-bbva">
-            <div class="cert-badge">💻</div>
-            <div class="cert-content">
-                <h3>Desarrollador Principiante</h3>
-                <p>Trailhead by Salesforce</p>
-                <span class="cert-date">Expedición: Marzo. 2025</span>
+        <div class="timeline-item">
+          <div class="timeline-date">Septiembre 2023 – Diciembre 2024</div>
+          <div class="timeline-info">
+            <h3>Data Engineer & Salesforce Developer · BBVA Technology S.L.U.</h3>
+            <div class="timeline-desc">
+              <p>Trabajo en capacidades y herramientas comerciales, combinando procesos de datos ETL y desarrollo Salesforce.</p>
+              <ul class="duties-list">
+                <li>Coordinación del equipo de Data y mejora de la metodología de trabajo con enfoque Agile.</li>
+                <li>Gestión de implantaciones, ventanas de despliegue y documentación técnica y funcional.</li>
+                <li>Desarrollo de procesos ETL con Powercenter y aseguramiento de la integridad de datos entre CRM y analítica.</li>
+              </ul>
             </div>
+          </div>
         </div>
-
-    </div>
-</section>
-
-
-        <section id="proyectos" class="section">
-            <h2 class="section-title">Proyectos destacados</h2>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <h3>SIPECA - Sistema Integral de peluquerías caninas</h3>
-                    <p>Software diseñado y desarrollado para la gestión integral de peluquerías caninas, cumple con la funcionalidad de gestión de clientes, mascotas, facturación, inventario, generación de tickets, impuestos...</p>
-                    <a href="https://github.com/KitCatProgrammer/SIPECA" class="project-link">Ver proyecto →</a>
-                </div>
-                <div class="project-card">
-                    <h3>BiquesDAM</h3>
-                    <p>Los requisitos que tiene que cumplir dicho proyecto y se tratan de puntos importantes a evaluar. Algunos de estos requisitos mínimos son los siguientes: utilizar tres gestores de bases de datos diferentes, utilizar tanto Ktor como Springboot para crear los microservicios, tener diferentes microservicios, cada microservicio implementa sus propias operaciones CRUD, todos los microservicios deben estar protegidos así como sus rutas, se debe desplegar todas las bases de datos a través de docker, alguno de los modelos debe estar cacheados.</p>
-                    <a href="https://github.com/idanirf/BiquesDAM" class="project-link">Ver proyecto →</a>
-                </div>
-                <div class="project-card">
-                    <h3>Sistema de gestión de almacenes</h3>
-                    <p>Software dedicado a la gestión de almacenes, cumpliendo con la funcionalidad de inventario, exportacion de datos e importación, recepción y alta de mercancia, gestión de proveedores, generación de albaranes, realización de pedidos online por el cliente final, multiusario por perfilado, copias de seguridad.</p>
-                    <a href="https://github.com/idanirf/gadam" class="project-link">Ver proyecto →</a>
-                </div>
-                <div class="project-card">
-                    <h3>DireHospitality</h3>
-                    <p>Proyecto educativo para la generación y gestión de citas de un centro médico.</p>
-                    <a href="https://github.com/idanirf/direHospitality" class="project-link">Ver proyecto →</a>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="container">
-            <p>© 2026 Daniel Rodríguez Fernández.</p>
+        <div class="timeline-item">
+          <div class="timeline-date">Septiembre 2022 – Marzo 2025</div>
+          <div class="timeline-info">
+            <h3>Profesor especialista en FP de Informática · Profesional independiente</h3>
+            <div class="timeline-desc"><p>Formación y apoyo técnico para alumnado de ciclos formativos de SMR, ASIR, DAM y DAW.</p><ul class="duties-list"><li>Impartición de contenidos de bases de datos, programación, sistemas operativos y redes.</li><li>Preparación de ejercicios y pruebas prácticas, y tutorización de proyectos de fin de ciclo.</li><li>Adaptación de conceptos técnicos a distintos niveles de aprendizaje.</li></ul></div>
+          </div>
         </div>
-    </footer>
-
-    <div id="contact-modal" class="modal-overlay">
-        <div class="modal-card">
-            <button class="modal-close" id="close-modal">&times;</button>
-            <div class="modal-header">
-                <div class="logo">DANI<span>RODRÍGUEZ</span></div>
-                <p>¿Hablamos? Estaré encantado de atenderte.</p>
-            </div>
-            <div class="modal-body">
-                <div class="contact-item">
-                    <span class="contact-icon">📧</span>
-                    <div>
-                        <label>Email</label>
-                        <a href="mailto:danielrodrifern@gmail.com">danielrodrifern@gmail.com</a>
-                    </div>
-                </div>
-                <div class="contact-item">
-                    <span class="contact-icon">📍</span>
-                    <div>
-                        <label>Ubicación</label>
-                        <p>Madrid, España</p>
-                    </div>
-                </div>
-            </div>
-            <div class="modal-footer">
-                <a href="mailto:danielrodrifern@gmail.com" class="btn-client">Enviar mensaje</a>
-            </div>
+        <div class="timeline-item">
+          <div class="timeline-date">Marzo 2021 – Junio 2021</div>
+          <div class="timeline-info">
+            <h3>Técnico en Seguridad Informática · GhM Soluciones Informáticas S.L.</h3>
+            <div class="timeline-desc"><p>Administración de seguridad perimetral y soporte técnico corporativo.</p><ul class="duties-list"><li>Configuración de firewalls SonicWall, políticas de seguridad y VPN.</li><li>Administración de Active Directory y sistemas de control horario.</li><li>Planificación de implantaciones y elaboración de documentación técnica.</li></ul></div>
+          </div>
         </div>
-    </div>
+      </div>
+    </section>
 
-    <script>
-        // Elementos
-        const themeBtn = document.getElementById('theme-toggle');
-        const contactBtn = document.getElementById('contact-trigger');
-        const modal = document.getElementById('contact-modal');
-        const closeBtn = document.getElementById('close-modal');
+    <section id="educacion" class="section">
+      <h2 class="section-title">Educación académica</h2>
+      <div class="education-grid">
+        <div class="education-card"><div class="edu-icon">🎓</div><div class="edu-info"><h3>Desarrollo de Aplicaciones Multiplataforma (DAM)</h3><p class="edu-school">I.E.S. Luis Vives · Grado Superior</p><span class="edu-tag">Programación & Software</span></div></div>
+        <div class="education-card"><div class="edu-icon">⚙️</div><div class="edu-info"><h3>Sistemas Microinformáticos y Redes (SMR)</h3><p class="edu-school">I.E.S. Luis Vives · Grado Medio</p><span class="edu-tag">Sistemas & Redes</span></div></div>
+      </div>
+    </section>
 
-        // Modo Oscuro
-        themeBtn.addEventListener('click', () => {
-            document.body.classList.toggle('dark-mode');
-            const isDark = document.body.classList.contains('dark-mode');
-            localStorage.setItem('theme', isDark ? 'dark' : 'light');
-        });
+    <section id="certificaciones" class="section">
+      <h2 class="section-title">Formación y certificaciones</h2>
+      <div class="certs-grid">
+        <div class="cert-card"><div class="cert-badge">☁️</div><div class="cert-content"><h3>Kotlin Developer for Backend</h3><p>OpenWebinars · Certificado profesional</p><a href="https://github.com/idanirf/Certifications/blob/master/kotlin_developer_for_backend.pdf" target="_blank" rel="noopener noreferrer" class="cert-date">Ver credencial ↗</a></div></div>
+        <div class="cert-card"><div class="cert-badge">🐍</div><div class="cert-content"><h3>Conociendo PySpark</h3><p>OpenWebinars · Big Data & ML</p><a href="https://drive.google.com/file/d/1PjwiMKNqGUBUI558NrpxkrYjIomDb0hC/view" target="_blank" rel="noopener noreferrer" class="cert-date">Ver credencial ↗</a></div></div>
+        <div class="cert-card"><div class="cert-badge">📊</div><div class="cert-content"><h3>Curso Kotlin</h3><p>OpenWebinars · Certificación técnica</p><a href="https://openwebinars.net/cert/7QAI" target="_blank" rel="noopener noreferrer" class="cert-date">Ver credencial ↗</a></div></div>
+        <div class="cert-card highlight-bbva"><div class="cert-badge">☁️</div><div class="cert-content"><h3>Administrador Principiante</h3><p>Trailhead by Salesforce</p><span class="cert-date">Julio 2024</span></div></div>
+        <div class="cert-card highlight-bbva"><div class="cert-badge">💻</div><div class="cert-content"><h3>Desarrollador Principiante</h3><p>Trailhead by Salesforce</p><span class="cert-date">Marzo 2025</span></div></div>
+      </div>
+    </section>
 
-        // Cargar tema guardado
-        if (localStorage.getItem('theme') === 'dark') {
-            document.body.classList.add('dark-mode');
-        }
+    <section id="proyectos" class="section">
+      <h2 class="section-title">Proyectos destacados</h2>
+      <div class="projects-grid">
+        <div class="project-card project-featured">
+          <span class="project-kicker">Proyecto profesional · En producción</span>
+          <h3>Plataforma de Gestión Operativa y Productividad</h3>
+          <p>Diseño y desarrollo, junto con el equipo técnico, de una plataforma propia de gestión operativa y análisis de productividad, integrada con Salesforce y Genesys. La solución centraliza información y procesos de gestión para facilitar el seguimiento de los equipos y la toma de decisiones.</p>
+          <ul class="duties-list"><li>Cálculo y gestión de retribución variable.</li><li>Seguimiento y visualización de KPI y productividad de equipos en tiempo real.</li><li>Gestión de vacaciones, ausencias y disponibilidad.</li><li>Generación de informes y análisis de datos.</li><li>Integración con Salesforce y Genesys.</li></ul>
+          <p class="project-role"><strong>Participación:</strong> análisis de necesidades, definición funcional, diseño y desarrollo junto al equipo técnico, seguimiento, QA y validación.</p>
+          <span class="project-note">Descripción funcional resumida; sin información interna ni datos confidenciales.</span>
+        </div>
+        <div class="project-card"><h3>SIPECA – Sistema Integral de Peluquerías Caninas</h3><p>Software para la gestión de peluquerías caninas: clientes, mascotas, facturación, inventario, tickets e impuestos.</p><a href="https://github.com/KitCatProgrammer/SIPECA" target="_blank" rel="noopener noreferrer" class="project-link">Ver proyecto ↗</a></div>
+        <div class="project-card"><h3>BiquesDAM</h3><p>Proyecto de arquitectura basada en microservicios, con diferentes gestores de bases de datos, operaciones CRUD, servicios desarrollados con Ktor y Spring Boot y despliegue de bases de datos mediante Docker.</p><a href="https://github.com/idanirf/BiquesDAM" target="_blank" rel="noopener noreferrer" class="project-link">Ver proyecto ↗</a></div>
+        <div class="project-card"><h3>Sistema de gestión de almacenes</h3><p>Aplicación para inventario, recepción de mercancía, proveedores, albaranes, pedidos online, exportación e importación de datos y gestión de usuarios por perfiles.</p><a href="https://github.com/idanirf/gadam" target="_blank" rel="noopener noreferrer" class="project-link">Ver proyecto ↗</a></div>
+        <div class="project-card"><h3>DireHospitality</h3><p>Proyecto educativo para la generación y gestión de citas de un centro médico.</p><a href="https://github.com/idanirf/direHospitality" target="_blank" rel="noopener noreferrer" class="project-link">Ver proyecto ↗</a></div>
+      </div>
+    </section>
+  </main>
 
-        // Modal
-        contactBtn.addEventListener('click', (e) => {
-            e.preventDefault();
-            modal.classList.add('active');
-        });
+  <footer class="footer"><div class="container"><p>© 2026 Daniel Rodríguez Fernández.</p><p>Project Management · Tecnología · Transformación digital</p></div></footer>
 
-        closeBtn.addEventListener('click', () => modal.classList.remove('active'));
+  <div id="contact-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-label="Información de contacto">
+    <div class="modal-card"><button class="modal-close" id="close-modal" aria-label="Cerrar">&times;</button><div class="modal-header"><div class="logo">DANI<span>RODRÍGUEZ</span></div><p>¿Hablamos? Estaré encantado de atenderte.</p></div><div class="modal-body">
+      <div class="contact-item"><span class="contact-icon">📧</span><div><label>Email</label><a href="mailto:danielrodrifern@gmail.com">danielrodrifern@gmail.com</a></div></div>
+      <div class="contact-item"><span class="contact-icon">📍</span><div><label>Ubicación</label><p>Madrid, España</p></div></div>
+      <div class="contact-item"><span class="contact-icon">in</span><div><label>LinkedIn</label><a href="https://www.linkedin.com/in/danielrodriguezfern/" target="_blank" rel="noopener noreferrer">linkedin.com/in/danielrodriguezfern</a></div></div>
+    </div><div class="modal-footer"><a href="mailto:danielrodrifern@gmail.com" class="btn-client">Enviar mensaje</a></div></div>
+  </div>
 
-        window.addEventListener('click', (e) => {
-            if (e.target === modal) modal.classList.remove('active');
-        });
-    </script>
+  <script>
+    const themeBtn = document.getElementById('theme-toggle');
+    const contactBtn = document.getElementById('contact-trigger');
+    const modal = document.getElementById('contact-modal');
+    const closeBtn = document.getElementById('close-modal');
+    if (localStorage.getItem('theme') === 'dark') document.body.classList.add('dark-mode');
+    themeBtn.addEventListener('click', () => {
+      document.body.classList.toggle('dark-mode');
+      localStorage.setItem('theme', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+    });
+    contactBtn.addEventListener('click', e => { e.preventDefault(); modal.classList.add('active'); closeBtn.focus(); });
+    closeBtn.addEventListener('click', () => modal.classList.remove('active'));
+    window.addEventListener('click', e => { if (e.target === modal) modal.classList.remove('active'); });
+    window.addEventListener('keydown', e => { if (e.key === 'Escape') modal.classList.remove('active'); });
+  </script>
 </body>
 </html>
